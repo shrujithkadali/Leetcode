@@ -121,6 +121,7 @@
 | [0020-valid-parentheses](https://github.com/shrujithkadali/Leetcode/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/shrujithkadali/Leetcode/tree/master/0042-trapping-rain-water) |
 | [0143-reorder-list](https://github.com/shrujithkadali/Leetcode/tree/master/0143-reorder-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/shrujithkadali/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/shrujithkadali/Leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/shrujithkadali/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/shrujithkadali/Leetcode/tree/master/0496-next-greater-element-i) |
@@ -168,6 +169,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrujithkadali/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0128-longest-consecutive-sequence](https://github.com/shrujithkadali/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0136-single-number](https://github.com/shrujithkadali/Leetcode/tree/master/0136-single-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/shrujithkadali/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/shrujithkadali/Leetcode/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/shrujithkadali/Leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/shrujithkadali/Leetcode/tree/master/0217-contains-duplicate) |
@@ -216,6 +218,7 @@
 | [0009-palindrome-number](https://github.com/shrujithkadali/Leetcode/tree/master/0009-palindrome-number) |
 | [0013-roman-to-integer](https://github.com/shrujithkadali/Leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/shrujithkadali/Leetcode/tree/master/0066-plus-one) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/shrujithkadali/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/shrujithkadali/Leetcode/tree/master/0189-rotate-array) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/shrujithkadali/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2413-smallest-even-multiple](https://github.com/shrujithkadali/Leetcode/tree/master/2413-smallest-even-multiple) |
