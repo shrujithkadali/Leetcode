@@ -79,6 +79,7 @@
 | [0027-remove-element](https://github.com/shrujithkadali/Leetcode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/shrujithkadali/Leetcode/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/shrujithkadali/Leetcode/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/shrujithkadali/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/shrujithkadali/Leetcode/tree/master/0217-contains-duplicate) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/shrujithkadali/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Trie
@@ -116,4 +117,5 @@
 |  |
 | ------- |
 | [0053-maximum-subarray](https://github.com/shrujithkadali/Leetcode/tree/master/0053-maximum-subarray) |
+| [0121-best-time-to-buy-and-sell-stock](https://github.com/shrujithkadali/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 <!---LeetCode Topics End-->
