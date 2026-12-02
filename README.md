@@ -144,6 +144,7 @@
 | [0739-daily-temperatures](https://github.com/shrujithkadali/Leetcode/tree/master/0739-daily-temperatures) |
 | [0844-backspace-string-compare](https://github.com/shrujithkadali/Leetcode/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/shrujithkadali/Leetcode/tree/master/0901-online-stock-span) |
+| [0946-validate-stack-sequences](https://github.com/shrujithkadali/Leetcode/tree/master/0946-validate-stack-sequences) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shrujithkadali/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/shrujithkadali/Leetcode/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shrujithkadali/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -205,6 +206,7 @@
 | [0735-asteroid-collision](https://github.com/shrujithkadali/Leetcode/tree/master/0735-asteroid-collision) |
 | [0739-daily-temperatures](https://github.com/shrujithkadali/Leetcode/tree/master/0739-daily-temperatures) |
 | [0905-sort-array-by-parity](https://github.com/shrujithkadali/Leetcode/tree/master/0905-sort-array-by-parity) |
+| [0946-validate-stack-sequences](https://github.com/shrujithkadali/Leetcode/tree/master/0946-validate-stack-sequences) |
 | [0977-squares-of-a-sorted-array](https://github.com/shrujithkadali/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/shrujithkadali/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/shrujithkadali/Leetcode/tree/master/1470-shuffle-the-array) |
@@ -234,6 +236,7 @@
 | [0657-robot-return-to-origin](https://github.com/shrujithkadali/Leetcode/tree/master/0657-robot-return-to-origin) |
 | [0735-asteroid-collision](https://github.com/shrujithkadali/Leetcode/tree/master/0735-asteroid-collision) |
 | [0844-backspace-string-compare](https://github.com/shrujithkadali/Leetcode/tree/master/0844-backspace-string-compare) |
+| [0946-validate-stack-sequences](https://github.com/shrujithkadali/Leetcode/tree/master/0946-validate-stack-sequences) |
 ## Math
 |  |
 | ------- |
