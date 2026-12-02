@@ -115,6 +115,7 @@
 | [0796-rotate-string](https://github.com/shrujithkadali/Leetcode/tree/master/0796-rotate-string) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shrujithkadali/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/shrujithkadali/Leetcode/tree/master/1108-defanging-an-ip-address) |
+| [1544-make-the-string-great](https://github.com/shrujithkadali/Leetcode/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shrujithkadali/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1768-merge-strings-alternately](https://github.com/shrujithkadali/Leetcode/tree/master/1768-merge-strings-alternately) |
 ## Stack
@@ -132,6 +133,7 @@
 | [0739-daily-temperatures](https://github.com/shrujithkadali/Leetcode/tree/master/0739-daily-temperatures) |
 | [0901-online-stock-span](https://github.com/shrujithkadali/Leetcode/tree/master/0901-online-stock-span) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shrujithkadali/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1544-make-the-string-great](https://github.com/shrujithkadali/Leetcode/tree/master/1544-make-the-string-great) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shrujithkadali/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
