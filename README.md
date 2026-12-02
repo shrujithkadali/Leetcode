@@ -27,6 +27,7 @@
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/shrujithkadali/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shrujithkadali/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [1108-defanging-an-ip-address](https://github.com/shrujithkadali/Leetcode/tree/master/1108-defanging-an-ip-address) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shrujithkadali/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
@@ -54,4 +55,12 @@
 |  |
 | ------- |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shrujithkadali/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
+## Array
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/shrujithkadali/Leetcode/tree/master/0014-longest-common-prefix) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/shrujithkadali/Leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
