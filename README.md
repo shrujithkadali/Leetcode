@@ -77,6 +77,7 @@
 | [0014-longest-common-prefix](https://github.com/shrujithkadali/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/shrujithkadali/Leetcode/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/shrujithkadali/Leetcode/tree/master/0027-remove-element) |
+| [0035-search-insert-position](https://github.com/shrujithkadali/Leetcode/tree/master/0035-search-insert-position) |
 | [0217-contains-duplicate](https://github.com/shrujithkadali/Leetcode/tree/master/0217-contains-duplicate) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/shrujithkadali/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Trie
@@ -102,4 +103,8 @@
 |  |
 | ------- |
 | [2413-smallest-even-multiple](https://github.com/shrujithkadali/Leetcode/tree/master/2413-smallest-even-multiple) |
+## Binary Search
+|  |
+| ------- |
+| [0035-search-insert-position](https://github.com/shrujithkadali/Leetcode/tree/master/0035-search-insert-position) |
 <!---LeetCode Topics End-->
