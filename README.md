@@ -76,6 +76,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/shrujithkadali/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/shrujithkadali/Leetcode/tree/master/0567-permutation-in-string) |
+| [0844-backspace-string-compare](https://github.com/shrujithkadali/Leetcode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/shrujithkadali/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/shrujithkadali/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/shrujithkadali/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -113,6 +114,7 @@
 | [0657-robot-return-to-origin](https://github.com/shrujithkadali/Leetcode/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/shrujithkadali/Leetcode/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/shrujithkadali/Leetcode/tree/master/0796-rotate-string) |
+| [0844-backspace-string-compare](https://github.com/shrujithkadali/Leetcode/tree/master/0844-backspace-string-compare) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shrujithkadali/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/shrujithkadali/Leetcode/tree/master/1108-defanging-an-ip-address) |
 | [1544-make-the-string-great](https://github.com/shrujithkadali/Leetcode/tree/master/1544-make-the-string-great) |
@@ -131,6 +133,7 @@
 | [0496-next-greater-element-i](https://github.com/shrujithkadali/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/shrujithkadali/Leetcode/tree/master/0739-daily-temperatures) |
+| [0844-backspace-string-compare](https://github.com/shrujithkadali/Leetcode/tree/master/0844-backspace-string-compare) |
 | [0901-online-stock-span](https://github.com/shrujithkadali/Leetcode/tree/master/0901-online-stock-span) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/shrujithkadali/Leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1544-make-the-string-great](https://github.com/shrujithkadali/Leetcode/tree/master/1544-make-the-string-great) |
@@ -217,6 +220,7 @@
 |  |
 | ------- |
 | [0657-robot-return-to-origin](https://github.com/shrujithkadali/Leetcode/tree/master/0657-robot-return-to-origin) |
+| [0844-backspace-string-compare](https://github.com/shrujithkadali/Leetcode/tree/master/0844-backspace-string-compare) |
 ## Math
 |  |
 | ------- |
