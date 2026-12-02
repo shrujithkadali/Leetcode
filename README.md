@@ -138,6 +138,7 @@
 | [0234-palindrome-linked-list](https://github.com/shrujithkadali/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/shrujithkadali/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/shrujithkadali/Leetcode/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/shrujithkadali/Leetcode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/shrujithkadali/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0735-asteroid-collision](https://github.com/shrujithkadali/Leetcode/tree/master/0735-asteroid-collision) |
@@ -199,6 +200,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/shrujithkadali/Leetcode/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/shrujithkadali/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0456-132-pattern](https://github.com/shrujithkadali/Leetcode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/shrujithkadali/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0560-subarray-sum-equals-k](https://github.com/shrujithkadali/Leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -258,6 +260,7 @@
 | ------- |
 | [0035-search-insert-position](https://github.com/shrujithkadali/Leetcode/tree/master/0035-search-insert-position) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0456-132-pattern](https://github.com/shrujithkadali/Leetcode/tree/master/0456-132-pattern) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -317,6 +320,7 @@
 | [0085-maximal-rectangle](https://github.com/shrujithkadali/Leetcode/tree/master/0085-maximal-rectangle) |
 | [0316-remove-duplicate-letters](https://github.com/shrujithkadali/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/shrujithkadali/Leetcode/tree/master/0402-remove-k-digits) |
+| [0456-132-pattern](https://github.com/shrujithkadali/Leetcode/tree/master/0456-132-pattern) |
 | [0496-next-greater-element-i](https://github.com/shrujithkadali/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/shrujithkadali/Leetcode/tree/master/0739-daily-temperatures) |
@@ -363,4 +367,8 @@
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/shrujithkadali/Leetcode/tree/master/0084-largest-rectangle-in-histogram) |
+## Ordered Set
+|  |
+| ------- |
+| [0456-132-pattern](https://github.com/shrujithkadali/Leetcode/tree/master/0456-132-pattern) |
 <!---LeetCode Topics End-->
