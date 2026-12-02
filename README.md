@@ -91,4 +91,9 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/shrujithkadali/Leetcode/tree/master/0009-palindrome-number) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/shrujithkadali/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
+| [2413-smallest-even-multiple](https://github.com/shrujithkadali/Leetcode/tree/master/2413-smallest-even-multiple) |
+## Number Theory
+|  |
+| ------- |
+| [2413-smallest-even-multiple](https://github.com/shrujithkadali/Leetcode/tree/master/2413-smallest-even-multiple) |
 <!---LeetCode Topics End-->
