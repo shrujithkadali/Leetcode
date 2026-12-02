@@ -1,0 +1,50 @@
+
+class Solution {
+public:
+    int largestRectangleArea(vector<int>& h) {
+        stack<int> st;
+        int maxi=0;
+        int n=h.size();
+
+        for(int i=0;i<=n;i++) {
+            int curr=(i==n)?0:h[i];
+
+            while(!st.empty() && h[st.top()]>curr) {
+                int height=h[st.top()];
+                st.pop();
+
+                int width=st.empty()?i:i-st.top()-1;
+
+                maxi=max(maxi,height*width);
+            }
+
+            st.push(i);
+        }
+
+        return maxi;
+    }
+
+    int maximalRectangle(vector<vector<char>>& matrix) {
+        if(matrix.empty())
+            return 0;
+
+        int m=matrix.size();
+        int n=matrix[0].size();
+
+        vector<int> h(n,0);
+        int ans=0;
+
+        for(int i=0;i<m;i++) {
+            for(int j=0;j<n;j++) {
+                if(matrix[i][j]=='1')
+                    h[j]++;
+                else
+                    h[j]=0;
+            }
+
+            ans=max(ans,largestRectangleArea(h));
+        }
+
+        return ans;
+    }
+};
