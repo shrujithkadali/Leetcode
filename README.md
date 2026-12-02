@@ -94,6 +94,7 @@
 | [0217-contains-duplicate](https://github.com/shrujithkadali/Leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/shrujithkadali/Leetcode/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0724-find-pivot-index](https://github.com/shrujithkadali/Leetcode/tree/master/0724-find-pivot-index) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/shrujithkadali/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Trie
 |  |
@@ -150,4 +151,8 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shrujithkadali/Leetcode/tree/master/0169-majority-element) |
+## Prefix Sum
+|  |
+| ------- |
+| [0724-find-pivot-index](https://github.com/shrujithkadali/Leetcode/tree/master/0724-find-pivot-index) |
 <!---LeetCode Topics End-->
