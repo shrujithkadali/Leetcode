@@ -126,6 +126,7 @@
 | [0496-next-greater-element-i](https://github.com/shrujithkadali/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/shrujithkadali/Leetcode/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/shrujithkadali/Leetcode/tree/master/0901-online-stock-span) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shrujithkadali/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
@@ -281,6 +282,7 @@
 | [0496-next-greater-element-i](https://github.com/shrujithkadali/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0503-next-greater-element-ii) |
 | [0739-daily-temperatures](https://github.com/shrujithkadali/Leetcode/tree/master/0739-daily-temperatures) |
+| [0901-online-stock-span](https://github.com/shrujithkadali/Leetcode/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
 | ------- |
@@ -314,4 +316,9 @@
 |  |
 | ------- |
 | [0155-min-stack](https://github.com/shrujithkadali/Leetcode/tree/master/0155-min-stack) |
+| [0901-online-stock-span](https://github.com/shrujithkadali/Leetcode/tree/master/0901-online-stock-span) |
+## Data Stream
+|  |
+| ------- |
+| [0901-online-stock-span](https://github.com/shrujithkadali/Leetcode/tree/master/0901-online-stock-span) |
 <!---LeetCode Topics End-->
