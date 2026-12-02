@@ -22,6 +22,7 @@
 | [0438-find-all-anagrams-in-a-string](https://github.com/shrujithkadali/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/shrujithkadali/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/shrujithkadali/Leetcode/tree/master/0560-subarray-sum-equals-k) |
+| [0567-permutation-in-string](https://github.com/shrujithkadali/Leetcode/tree/master/0567-permutation-in-string) |
 ## Linked List
 |  |
 | ------- |
@@ -48,6 +49,7 @@
 | [0344-reverse-string](https://github.com/shrujithkadali/Leetcode/tree/master/0344-reverse-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/shrujithkadali/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0567-permutation-in-string](https://github.com/shrujithkadali/Leetcode/tree/master/0567-permutation-in-string) |
 | [0876-middle-of-the-linked-list](https://github.com/shrujithkadali/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [0905-sort-array-by-parity](https://github.com/shrujithkadali/Leetcode/tree/master/0905-sort-array-by-parity) |
 | [0977-squares-of-a-sorted-array](https://github.com/shrujithkadali/Leetcode/tree/master/0977-squares-of-a-sorted-array) |
@@ -77,6 +79,7 @@
 | [0409-longest-palindrome](https://github.com/shrujithkadali/Leetcode/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/shrujithkadali/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/shrujithkadali/Leetcode/tree/master/0557-reverse-words-in-a-string-iii) |
+| [0567-permutation-in-string](https://github.com/shrujithkadali/Leetcode/tree/master/0567-permutation-in-string) |
 | [0657-robot-return-to-origin](https://github.com/shrujithkadali/Leetcode/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/shrujithkadali/Leetcode/tree/master/0709-to-lower-case) |
 | [0796-rotate-string](https://github.com/shrujithkadali/Leetcode/tree/master/0796-rotate-string) |
@@ -240,6 +243,7 @@
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shrujithkadali/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/shrujithkadali/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
+| [0567-permutation-in-string](https://github.com/shrujithkadali/Leetcode/tree/master/0567-permutation-in-string) |
 ## Manacher
 |  |
 | ------- |
