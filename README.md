@@ -23,6 +23,7 @@
 | [0409-longest-palindrome](https://github.com/shrujithkadali/Leetcode/tree/master/0409-longest-palindrome) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/shrujithkadali/Leetcode/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/shrujithkadali/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/shrujithkadali/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/shrujithkadali/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0567-permutation-in-string](https://github.com/shrujithkadali/Leetcode/tree/master/0567-permutation-in-string) |
 ## Linked List
@@ -122,6 +123,7 @@
 | [0143-reorder-list](https://github.com/shrujithkadali/Leetcode/tree/master/0143-reorder-list) |
 | [0155-min-stack](https://github.com/shrujithkadali/Leetcode/tree/master/0155-min-stack) |
 | [0234-palindrome-linked-list](https://github.com/shrujithkadali/Leetcode/tree/master/0234-palindrome-linked-list) |
+| [0496-next-greater-element-i](https://github.com/shrujithkadali/Leetcode/tree/master/0496-next-greater-element-i) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/shrujithkadali/Leetcode/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 ## Bracket Sequences
 |  |
@@ -171,6 +173,7 @@
 | [0350-intersection-of-two-arrays-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/shrujithkadali/Leetcode/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/shrujithkadali/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0496-next-greater-element-i](https://github.com/shrujithkadali/Leetcode/tree/master/0496-next-greater-element-i) |
 | [0560-subarray-sum-equals-k](https://github.com/shrujithkadali/Leetcode/tree/master/0560-subarray-sum-equals-k) |
 | [0724-find-pivot-index](https://github.com/shrujithkadali/Leetcode/tree/master/0724-find-pivot-index) |
 | [0905-sort-array-by-parity](https://github.com/shrujithkadali/Leetcode/tree/master/0905-sort-array-by-parity) |
@@ -271,6 +274,7 @@
 |  |
 | ------- |
 | [0042-trapping-rain-water](https://github.com/shrujithkadali/Leetcode/tree/master/0042-trapping-rain-water) |
+| [0496-next-greater-element-i](https://github.com/shrujithkadali/Leetcode/tree/master/0496-next-greater-element-i) |
 ## Queue
 |  |
 | ------- |
