@@ -86,4 +86,8 @@
 |  |
 | ------- |
 | [0657-robot-return-to-origin](https://github.com/shrujithkadali/Leetcode/tree/master/0657-robot-return-to-origin) |
+## Math
+|  |
+| ------- |
+| [0009-palindrome-number](https://github.com/shrujithkadali/Leetcode/tree/master/0009-palindrome-number) |
 <!---LeetCode Topics End-->
