@@ -102,6 +102,7 @@
 | [0125-valid-palindrome](https://github.com/shrujithkadali/Leetcode/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/shrujithkadali/Leetcode/tree/master/0151-reverse-words-in-a-string) |
 | [0205-isomorphic-strings](https://github.com/shrujithkadali/Leetcode/tree/master/0205-isomorphic-strings) |
+| [0227-basic-calculator-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0227-basic-calculator-ii) |
 | [0242-valid-anagram](https://github.com/shrujithkadali/Leetcode/tree/master/0242-valid-anagram) |
 | [0290-word-pattern](https://github.com/shrujithkadali/Leetcode/tree/master/0290-word-pattern) |
 | [0316-remove-duplicate-letters](https://github.com/shrujithkadali/Leetcode/tree/master/0316-remove-duplicate-letters) |
@@ -133,6 +134,7 @@
 | [0143-reorder-list](https://github.com/shrujithkadali/Leetcode/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shrujithkadali/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0155-min-stack](https://github.com/shrujithkadali/Leetcode/tree/master/0155-min-stack) |
+| [0227-basic-calculator-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0227-basic-calculator-ii) |
 | [0234-palindrome-linked-list](https://github.com/shrujithkadali/Leetcode/tree/master/0234-palindrome-linked-list) |
 | [0316-remove-duplicate-letters](https://github.com/shrujithkadali/Leetcode/tree/master/0316-remove-duplicate-letters) |
 | [0402-remove-k-digits](https://github.com/shrujithkadali/Leetcode/tree/master/0402-remove-k-digits) |
@@ -241,6 +243,7 @@
 | [0066-plus-one](https://github.com/shrujithkadali/Leetcode/tree/master/0066-plus-one) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/shrujithkadali/Leetcode/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/shrujithkadali/Leetcode/tree/master/0189-rotate-array) |
+| [0227-basic-calculator-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0227-basic-calculator-ii) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/shrujithkadali/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2413-smallest-even-multiple](https://github.com/shrujithkadali/Leetcode/tree/master/2413-smallest-even-multiple) |
 ## Number Theory
