@@ -9,6 +9,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0217-contains-duplicate](https://github.com/shrujithkadali/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shrujithkadali/Leetcode/tree/master/0242-valid-anagram) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Linked List
 |  |
 | ------- |
@@ -26,6 +27,7 @@
 | [0142-linked-list-cycle-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0142-linked-list-cycle-ii) |
 | [0283-move-zeroes](https://github.com/shrujithkadali/Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/shrujithkadali/Leetcode/tree/master/0344-reverse-string) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/shrujithkadali/Leetcode/tree/master/0876-middle-of-the-linked-list) |
 | [1768-merge-strings-alternately](https://github.com/shrujithkadali/Leetcode/tree/master/1768-merge-strings-alternately) |
 ## Floyd's Cycle Finding Algorithm
@@ -83,6 +85,7 @@
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrujithkadali/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/shrujithkadali/Leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/shrujithkadali/Leetcode/tree/master/0283-move-zeroes) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/shrujithkadali/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Trie
 |  |
@@ -93,6 +96,7 @@
 | ------- |
 | [0217-contains-duplicate](https://github.com/shrujithkadali/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shrujithkadali/Leetcode/tree/master/0242-valid-anagram) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Simulation
 |  |
 | ------- |
@@ -111,6 +115,7 @@
 |  |
 | ------- |
 | [0035-search-insert-position](https://github.com/shrujithkadali/Leetcode/tree/master/0035-search-insert-position) |
+| [0350-intersection-of-two-arrays-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
 ## Divide and Conquer
 |  |
 | ------- |
