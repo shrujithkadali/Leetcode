@@ -12,6 +12,7 @@
 | [0217-contains-duplicate](https://github.com/shrujithkadali/Leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/shrujithkadali/Leetcode/tree/master/0242-valid-anagram) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
+| [0383-ransom-note](https://github.com/shrujithkadali/Leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/shrujithkadali/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/shrujithkadali/Leetcode/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0560-subarray-sum-equals-k](https://github.com/shrujithkadali/Leetcode/tree/master/0560-subarray-sum-equals-k) |
@@ -56,6 +57,7 @@
 | [0125-valid-palindrome](https://github.com/shrujithkadali/Leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/shrujithkadali/Leetcode/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/shrujithkadali/Leetcode/tree/master/0344-reverse-string) |
+| [0383-ransom-note](https://github.com/shrujithkadali/Leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/shrujithkadali/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0657-robot-return-to-origin](https://github.com/shrujithkadali/Leetcode/tree/master/0657-robot-return-to-origin) |
 | [0709-to-lower-case](https://github.com/shrujithkadali/Leetcode/tree/master/0709-to-lower-case) |
@@ -176,6 +178,7 @@
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/shrujithkadali/Leetcode/tree/master/0169-majority-element) |
+| [0383-ransom-note](https://github.com/shrujithkadali/Leetcode/tree/master/0383-ransom-note) |
 | [0387-first-unique-character-in-a-string](https://github.com/shrujithkadali/Leetcode/tree/master/0387-first-unique-character-in-a-string) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
