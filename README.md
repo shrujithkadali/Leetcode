@@ -82,6 +82,7 @@
 | [0027-remove-element](https://github.com/shrujithkadali/Leetcode/tree/master/0027-remove-element) |
 | [0035-search-insert-position](https://github.com/shrujithkadali/Leetcode/tree/master/0035-search-insert-position) |
 | [0053-maximum-subarray](https://github.com/shrujithkadali/Leetcode/tree/master/0053-maximum-subarray) |
+| [0066-plus-one](https://github.com/shrujithkadali/Leetcode/tree/master/0066-plus-one) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrujithkadali/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0217-contains-duplicate](https://github.com/shrujithkadali/Leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/shrujithkadali/Leetcode/tree/master/0283-move-zeroes) |
@@ -105,6 +106,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/shrujithkadali/Leetcode/tree/master/0009-palindrome-number) |
+| [0066-plus-one](https://github.com/shrujithkadali/Leetcode/tree/master/0066-plus-one) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/shrujithkadali/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2413-smallest-even-multiple](https://github.com/shrujithkadali/Leetcode/tree/master/2413-smallest-even-multiple) |
 ## Number Theory
