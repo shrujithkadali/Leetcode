@@ -72,6 +72,7 @@
 | ------- |
 | [0014-longest-common-prefix](https://github.com/shrujithkadali/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0217-contains-duplicate](https://github.com/shrujithkadali/Leetcode/tree/master/0217-contains-duplicate) |
+| [1431-kids-with-the-greatest-number-of-candies](https://github.com/shrujithkadali/Leetcode/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 ## Trie
 |  |
 | ------- |
