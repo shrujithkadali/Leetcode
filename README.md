@@ -26,6 +26,7 @@
 | [0125-valid-palindrome](https://github.com/shrujithkadali/Leetcode/tree/master/0125-valid-palindrome) |
 | [0141-linked-list-cycle](https://github.com/shrujithkadali/Leetcode/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0142-linked-list-cycle-ii) |
+| [0189-rotate-array](https://github.com/shrujithkadali/Leetcode/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/shrujithkadali/Leetcode/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/shrujithkadali/Leetcode/tree/master/0344-reverse-string) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -86,6 +87,7 @@
 | [0066-plus-one](https://github.com/shrujithkadali/Leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/shrujithkadali/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrujithkadali/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0189-rotate-array](https://github.com/shrujithkadali/Leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/shrujithkadali/Leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/shrujithkadali/Leetcode/tree/master/0283-move-zeroes) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/shrujithkadali/Leetcode/tree/master/0350-intersection-of-two-arrays-ii) |
@@ -110,6 +112,7 @@
 | ------- |
 | [0009-palindrome-number](https://github.com/shrujithkadali/Leetcode/tree/master/0009-palindrome-number) |
 | [0066-plus-one](https://github.com/shrujithkadali/Leetcode/tree/master/0066-plus-one) |
+| [0189-rotate-array](https://github.com/shrujithkadali/Leetcode/tree/master/0189-rotate-array) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/shrujithkadali/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [2413-smallest-even-multiple](https://github.com/shrujithkadali/Leetcode/tree/master/2413-smallest-even-multiple) |
 ## Number Theory
