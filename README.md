@@ -87,6 +87,7 @@
 | [0066-plus-one](https://github.com/shrujithkadali/Leetcode/tree/master/0066-plus-one) |
 | [0088-merge-sorted-array](https://github.com/shrujithkadali/Leetcode/tree/master/0088-merge-sorted-array) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrujithkadali/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+| [0136-single-number](https://github.com/shrujithkadali/Leetcode/tree/master/0136-single-number) |
 | [0189-rotate-array](https://github.com/shrujithkadali/Leetcode/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/shrujithkadali/Leetcode/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/shrujithkadali/Leetcode/tree/master/0283-move-zeroes) |
@@ -133,4 +134,8 @@
 | ------- |
 | [0053-maximum-subarray](https://github.com/shrujithkadali/Leetcode/tree/master/0053-maximum-subarray) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/shrujithkadali/Leetcode/tree/master/0121-best-time-to-buy-and-sell-stock) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0136-single-number](https://github.com/shrujithkadali/Leetcode/tree/master/0136-single-number) |
 <!---LeetCode Topics End-->
