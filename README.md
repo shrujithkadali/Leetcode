@@ -6,6 +6,7 @@
 | ------- |
 | [0001-two-sum](https://github.com/shrujithkadali/Leetcode/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/shrujithkadali/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0013-roman-to-integer](https://github.com/shrujithkadali/Leetcode/tree/master/0013-roman-to-integer) |
 | [0049-group-anagrams](https://github.com/shrujithkadali/Leetcode/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/shrujithkadali/Leetcode/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/shrujithkadali/Leetcode/tree/master/0141-linked-list-cycle) |
@@ -65,6 +66,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/shrujithkadali/Leetcode/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/shrujithkadali/Leetcode/tree/master/0005-longest-palindromic-substring) |
 | [0008-string-to-integer-atoi](https://github.com/shrujithkadali/Leetcode/tree/master/0008-string-to-integer-atoi) |
+| [0013-roman-to-integer](https://github.com/shrujithkadali/Leetcode/tree/master/0013-roman-to-integer) |
 | [0014-longest-common-prefix](https://github.com/shrujithkadali/Leetcode/tree/master/0014-longest-common-prefix) |
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/shrujithkadali/Leetcode/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0049-group-anagrams](https://github.com/shrujithkadali/Leetcode/tree/master/0049-group-anagrams) |
@@ -172,6 +174,7 @@
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/shrujithkadali/Leetcode/tree/master/0009-palindrome-number) |
+| [0013-roman-to-integer](https://github.com/shrujithkadali/Leetcode/tree/master/0013-roman-to-integer) |
 | [0066-plus-one](https://github.com/shrujithkadali/Leetcode/tree/master/0066-plus-one) |
 | [0189-rotate-array](https://github.com/shrujithkadali/Leetcode/tree/master/0189-rotate-array) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/shrujithkadali/Leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
